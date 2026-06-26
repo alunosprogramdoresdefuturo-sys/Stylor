@@ -1,0 +1,270 @@
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter', sans-serif;
+  background:linear-gradient(to bottom, #f8f5f2, #ebe5df);
+  color:#806040f1;
+  min-height:100vh;
+}
+
+/* ================= TOPO ================= */
+
+.foto {
+  width: 300px;
+  height: 50px;
+}
+
+.topo{
+  height:45vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('img/banner.jpg');
+    
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  color:white;
+
+  padding:20px;
+}
+
+.topo h1{
+  font-family:'Cormorant Garamond', serif;
+  font-size:5rem;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.topo p{
+  font-size:1.2rem;
+  font-weight:300;
+  max-width:600px;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+  width:90%;
+  max-width:1300px;
+
+  margin:auto;
+  padding:60px 0;
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+  gap:35px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  background:white;
+  border-radius:22px;
+  overflow:hidden;
+
+  text-decoration:none;
+  color:#222;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+  transition:0.4s ease;
+  position:relative;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card img{
+  width:100%;
+  height:330px;
+  object-fit:cover;
+
+  transition:0.5s;
+}
+
+.card:hover img{
+  transform:scale(1.05);
+}
+
+.card h2{
+  font-family:'Cormorant Garamond', serif;
+
+  font-size:2rem;
+  text-align:center;
+
+  padding:22px;
+  letter-spacing:1px;
+}
+
+/* ================= PÁGINA DOS ESTILOS ================= */
+
+.pagina-estilo{
+  width:90%;
+  max-width:900px;
+
+  margin:50px auto;
+
+  background:white;
+  border-radius:25px;
+
+  overflow:hidden;
+
+  box-shadow:0 15px 40px rgba(0,0,0,0.12);
+
+  animation:fade 0.8s ease;
+}
+
+.pagina-estilo img{
+  width:100%;
+  height:500px;
+  object-fit:cover;
+}
+
+.pagina-estilo h1{
+  font-family:'Cormorant Garamond', serif;
+
+  font-size:4rem;
+  text-align:center;
+
+  margin-top:35px;
+  color:#111;
+}
+
+.pagina-estilo h2{
+  font-size:1.5rem;
+  margin:30px 50px 10px;
+  color:#444;
+}
+
+.pagina-estilo p{
+  font-size:1.1rem;
+  line-height:1.9;
+
+  margin:0 50px 20px;
+  color:#555;
+}
+
+/* ================= BOTÃO ================= */
+
+.pagina-estilo a{
+  display:inline-block;
+
+  margin:20px 50px 50px;
+
+  padding:14px 28px;
+
+  background:#111;
+  color:white;
+
+  text-decoration:none;
+
+  border-radius:12px;
+
+  font-weight:500;
+
+  transition:0.3s;
+}
+
+.pagina-estilo a:hover{
+  background:#8b5e3c;
+  transform:translateY(-3px);
+}
+
+/* ================= ANIMAÇÃO ================= */
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* ================= RESPONSIVO ================= */
+
+@media(max-width:900px){
+
+  .topo{
+    height:38vh;
+  }
+
+  .topo h1{
+    font-size:3.5rem;
+  }
+
+  .pagina-estilo img{
+    height:350px;
+  }
+
+  .pagina-estilo h1{
+    font-size:2.8rem;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .topo h1{
+    font-size:2.8rem;
+  }
+
+  .topo p{
+    font-size:1rem;
+  }
+
+  .container{
+    width:92%;
+    gap:25px;
+  }
+
+  .card img{
+    height:260px;
+  }
+
+  .pagina-estilo{
+    width:94%;
+  }
+
+  .pagina-estilo img{
+    height:260px;
+  }
+
+  .pagina-estilo h1{
+    font-size:2.2rem;
+    margin-top:25px;
+  }
+
+  .pagina-estilo h2{
+    margin:25px 25px 10px;
+  }
+
+  .pagina-estilo p{
+    margin:0 25px 18px;
+    font-size:1rem;
+  }
+
+  .pagina-estilo a{
+    margin:20px 25px 35px;
+    width:calc(100% - 50px);
+    text-align:center;
+  }
+
+}
